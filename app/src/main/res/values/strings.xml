@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Visual Sounds</string>
+    <string name="how_it_works">Shows Fortnite-style direction arcs on top of your game. It captures the game\'s own audio output (no microphone) and analyzes it in real time: your own sounds are panned dead-center and get filtered out, everything panned left or right appears as a cue on the ring around your screen center.</string>
+    <string name="allow_overlay">1. Allow display over other apps</string>
+    <string name="start_capture">2. Start capture</string>
+    <string name="stop">Stop</string>
+    <string name="overlay_granted">Overlay permission already granted</string>
+    <string name="need_overlay_first">Grant the overlay permission first</string>
+    <string name="status_ready">Ready. Start capture, then switch to your game.</string>
+    <string name="status_need_overlay">Overlay permission needed before starting.</string>
+    <string name="status_running">Capturing — cues are drawn over your game.</string>
+    <string name="status_stopped">Stopped.</string>
+    <string name="legend">Yellow = footsteps / movement\nRed = gunfire / explosions\nBlue = gadgets / high-detail sounds\nCloser to screen edge and brighter = louder = closer</string>
+    <string name="notif_channel">Capture status</string>
+    <string name="notif_title">Visual Sounds is running</string>
+    <string name="notif_text">Listening for enemy audio cues</string>
+</resources>
