@@ -5,6 +5,7 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.view.Choreographer
 import android.view.View
+import kotlin.math.min
 
 class CueOverlay(context: Context) : View(context) {
 
